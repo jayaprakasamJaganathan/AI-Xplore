@@ -1,0 +1,154 @@
+A1: SVM Industry.pdf - Answers
+========================================
+
+Source: SVM  Industry.pdf
+
+1. A legal-services company must classify documents into “relevant” and “irrelevant.” It has 3,000 labelled documents represented by 80,000 sparse TF–IDF features. Its initial priority is a reliable, computationally manageable baseline. Which choice is most defensible?
+   → (B) A linear SVM because sparse, high-dimensional text can often be separated effectively without a nonlinear kernel.
+
+2. A factory has 600 labelled component images. A pretrained vision model already produces useful embeddings. The factory wants to compare classification approaches before collecting more data. Which approach best tests whether the existing representation is sufficient?
+   → (D) Evaluate a regularized SVM on the embeddings using a suitable held-out evaluation.
+
+3. An SVM-based fraud detector obtains 99.7% accuracy. Only 0.3% of transactions are fraudulent, and the detector predicts every transaction as legitimate. What is the most important conclusion?
+   → (A) Accuracy conceals failure to identify the minority class; fraud recall and precision must also be examined.
+
+4. A manufacturer penalizes missed defects more heavily than unnecessary inspections. It increases the SVM penalty for violations involving defective components. Which expectation is justified?
+   → (C) Training becomes more sensitive to violations involving defects, but operational trade-offs still require validation.
+
+5. A sensor classifier uses temperature, vibration, and pressure. Pressure values are numerically thousands of times larger than the other measurements. An RBF SVM performs poorly. Which explanation should be investigated first?
+   → (B) Unscaled features can cause pressure to dominate the distance calculations.
+
+6. A production team retrains an SVM but accidentally uses a new scaler when serving predictions from the old model. What is the principal risk?
+   → (D) Inputs are represented differently from training, potentially changing scores and predictions.
+
+7. A machine-monitoring dataset contains thousands of overlapping time windows from each operating cycle. Randomly splitting windows produces excellent validation scores. Performance collapses on new cycles. Which issue is most likely?
+   → (A) Correlated windows from the same cycle appeared in both training and validation.
+
+8. A hospital develops an SVM using several recordings from each patient. It wants to predict outcomes for previously unseen patients. Which evaluation design best matches this goal?
+   → (B) Keep each patient’s recordings together when constructing training and validation partitions.
+
+9. A bank wants to evaluate how an SVM trained today would perform on future transactions. Fraud strategies change over time. Which evaluation is most relevant?
+   → (C) Train on earlier transactions and evaluate on later ones, while preventing future information from entering training.
+
+10. A quality-control dataset contains both genuine difficult examples and some incorrect labels. A nearly hard-margin configuration performs poorly on new data. What is the strongest conceptual explanation?
+   → (A) Allowing margin violations can prevent the classifier from fitting unreliable observations too aggressively.
+
+11. An RBF SVM achieves almost perfect training accuracy but poor validation accuracy. Both its penalty parameter and kernel locality parameter are large. Which interpretation is most plausible?
+   → (D) Strong pressure to fit training points combined with highly local similarities can produce an overly specific boundary.
+
+12. An RBF SVM predicts almost the same class throughout a dataset, including on training examples. The kernel locality parameter is extremely small. What should the team consider?
+   → (B) Kernel similarities may vary too little to express the useful distinctions in the data.
+
+13. A semiconductor company compares linear and RBF SVMs on engineered measurements. Their validation performance is nearly identical, but the linear model is much faster. Which decision is most defensible?
+   → (C) Prefer the linear model if it meets the operational requirements and the performance difference is negligible.
+
+14. A network-security team has millions of labelled flows. An exact kernel SVM becomes expensive to train. Which strategy most directly addresses this limitation while retaining the possibility of nonlinear features?
+   → (A) Use an approximate kernel feature map with a scalable linear classifier.
+
+15. Two RBF SVMs have similar validation performance. One uses 400 support vectors; the other uses 40,000. The system must score transactions under a strict latency limit. Which additional consideration matters most?
+   → (D) More support vectors generally increase kernel prediction work and model storage.
+
+16. An embedded device must classify vibration features with limited memory. A linear SVM was trained on a large dataset. Why can its deployment representation remain compact?
+   → (B) Its prediction function can be stored as a weight vector and intercept.
+
+17. A procurement team asks why a linear SVM flagged an invoice. The inputs are named, interpretable features. Which explanation is most appropriate?
+   → (C) Feature contributions to the decision score can be examined, with attention to scaling and correlated inputs.
+
+18. Two strongly correlated measurements receive very different linear SVM coefficients. A manager concludes that the larger coefficient identifies the only useful measurement. Why is this conclusion weak?
+   → (A) Correlated features can share predictive information, and individual coefficients may depend on scaling and regularization.
+
+19. An RBF SVM separates two product categories using laboratory measurements. A new observation lies extremely far from all training observations. The classifier gives a label. What should the team infer?
+   → (D) The binary label alone does not establish reliable behavior outside the training distribution.
+
+20. A customer-service system treats an SVM score of 0.8 as an 80% probability that a complaint requires escalation. What is the conceptual error?
+   → (B) A raw decision score is not automatically a calibrated class probability.
+
+21. An insurer needs reliable risk probabilities rather than only class labels. It plans to calibrate an SVM. Which design is most defensible?
+   → (C) Fit calibration using held-out or out-of-fold scores and evaluate probability quality separately.
+
+22. A fraud-review team can inspect only 200 transactions per day. Its SVM outputs continuous decision scores. Which operational approach best matches this constraint?
+   → (A) Rank transactions and assess how many genuine frauds appear within the daily review budget.
+
+23. A defect detector’s decision threshold is lowered to send more items for inspection. With scores held fixed, what is the expected trade-off?
+   → (D) More positives are predicted, so recall cannot decrease while false positives may increase.
+
+24. A company compares two SVMs using independently chosen decision thresholds. One has greater recall but sends three times as many cases for manual review. What comparison is most useful?
+   → (B) Compare performance at a common review budget or another explicitly defined operating constraint.
+
+25. A one-class SVM is trained mainly on normal machine operation. It rejects a new operating mode as anomalous, although engineers consider that mode safe. What is the best interpretation?
+   → (C) Novelty relative to the training data is not the same as operational danger.
+
+26. A factory has abundant normal data but almost no examples of every possible failure type. Why might a one-class SVM be considered?
+   → (A) It can model a region associated with normal observations and flag departures without requiring labels for all failure types.
+
+27. A one-class SVM is trained on “normal” data containing a recurring undetected fault pattern. What risk does this create?
+   → (D) The model may incorporate the recurring fault into its learned notion of normal operation.
+
+28. A machine has distinct normal operating regimes: idle, startup, and full load. A pooled anomaly detector creates frequent alarms during startup. Which investigation is most appropriate?
+   → (B) Check regime coverage and consider conditioning the detector on operating mode.
+
+29. A team increases the ν parameter of a one-class SVM and claims that this specifies the exact future anomaly rate. What is the flaw?
+   → (C) Its training-related bounds do not determine the exact anomaly rate on future data.
+
+30. A chemical plant uses support vector regression to estimate a continuously measured concentration. Small errors within the sensor’s measurement tolerance are operationally unimportant. Why is ε-SVR conceptually suitable?
+   → (A) Its loss can ignore residuals within a specified tolerance band.
+
+31. A forecasting team widens the ε-insensitive tube in SVR while keeping other settings fixed. What is the most defensible expectation?
+   → (D) More residuals may fall within the unpenalized region, potentially producing a sparser model.
+
+32. A maintenance team uses SVR for remaining-useful-life prediction. It obtains low random-split error but poor performance on previously unseen machines. Which evaluation issue should be examined?
+   → (B) Measurements from the same machine may have appeared in both training and validation.
+
+33. A lender trains an SVM on loan applications that include a variable recorded only after the loan outcome is known. Why is excellent validation performance suspicious?
+   → (C) The model may be using information unavailable at the actual decision time.
+
+34. A factory duplicates rare defective examples before randomly dividing the data into training and validation. Why can the resulting evaluation be misleading?
+   → (A) Copies of the same original observation can appear on both sides of the split.
+
+35. A team selects features using labels from the complete dataset and then cross-validates an SVM on those features. Which change is needed for a sound evaluation?
+   → (D) Fit label-informed feature selection separately within each training fold.
+
+36. An organization searches hundreds of SVM configurations and chooses the best cross-validation score. Why should it reserve an independent final evaluation or use nested cross-validation?
+   → (B) Choosing the best configuration can also select favourable noise in the validation estimates.
+
+37. A speech-authentication SVM performs well in a quiet laboratory but poorly on telephone recordings. What is the strongest first hypothesis?
+   → (C) Recording conditions have changed the input distribution or the quality of the representation.
+
+38. A defect classifier uses image embeddings from a pretrained network. A linear SVM performs poorly. Which conclusion is most justified?
+   → (A) The representation, the boundary model, the labels, and the evaluation setup all warrant investigation.
+
+39. A retailer uses integer codes 1, 2, and 3 for three unordered product categories as an RBF SVM input. What concern arises?
+   → (D) The encoding introduces distances and ordering that may not reflect the categories’ meaning.
+
+40. An industrial classifier has many missing sensor values. The team imputes missing values using averages computed from the entire dataset before cross-validation. What is the best correction?
+   → (B) Fit the imputation procedure using each training fold and apply it to that fold’s validation data.
+
+41. A safety classifier is trained mostly on common operating conditions. Rare but important conditions are absent. It achieves high validation accuracy on similarly sampled data. What does this result fail to establish?
+   → (C) Whether the model performs adequately in the omitted rare operating conditions.
+
+42. A cybersecurity team wants to use SVM margin magnitude as a confidence indicator. Which qualification is essential?
+   → (A) Large margins do not, by themselves, guarantee calibrated confidence or correctness under distribution shift.
+
+43. A company considers comparing raw score magnitudes from independently trained SVMs for different departments. Why can this be misleading?
+   → (D) Score scales can differ with representation, regularization, and model formulation.
+
+44. A multiclass document classifier uses one-versus-rest SVMs. Several classifiers produce positive scores for the same document. What does this indicate?
+   → (B) Independent binary classifiers can make overlapping positive decisions, so a multiclass decision rule is needed.
+
+45. A product-recognition system was trained to distinguish ten known product types. A completely new product appears. What is a limitation of ordinary closed-set multiclass SVM use?
+   → (C) It can assign the new product to a known class unless an appropriate rejection mechanism is included.
+
+46. A bank deploys an SVM whose training data are balanced, but fraud becomes much rarer in production. Even if class-conditional detection rates remain unchanged, which operational quantity can change substantially?
+   → (A) The proportion of fraud among flagged transactions.
+
+47. A production team monitors only the percentage of positive SVM predictions. That percentage remains stable while model performance deteriorates. Why is this possible?
+   → (D) Errors and underlying data relationships can change while the overall prediction rate stays similar.
+
+48. An SVM fraud detector is retrained using only transactions that investigators previously reviewed. Most unflagged transactions never receive verified labels. What concern deserves attention?
+   → (B) Label availability depends on earlier selection decisions, which can bias retraining and evaluation.
+
+49. A factory proposes automatically retraining an anomaly detector on all recent observations after many alarms appear. Why might this be a poor response?
+   → (C) Without investigation, genuine faults may be incorporated into the updated definition of normal operation.
+
+50. A team must choose between an SVM and another classifier. The SVM has slightly higher overall accuracy, but worse recall for costly failures, greater latency, and no validated probability calibration. Which decision principle is strongest?
+   → (A) Select the model using task-specific error costs, operating constraints, and properly validated performance.

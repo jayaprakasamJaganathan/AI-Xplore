@@ -1,0 +1,191 @@
+A3: Support Vector Machines MCQs.docx - Answers
+========================================
+
+Source: Support Vector Machines MCQs.docx
+
+Part 1: Multiple Choice Questions
+----------------------------------------
+
+1. What is the primary objective of a Support Vector Machine (SVM)?
+   → B. Maximize the margin between classes
+
+2. In SVM, what are “support vectors”?
+   → C. Data points closest to the decision boundary
+
+3. Which type of learning is SVM primarily associated with?
+   → B. Supervised learning
+
+4. SVM is mainly used for:
+   → C. Classification and regression
+
+5. What is meant by the “margin” in SVM?
+   → B. Distance between decision boundary and nearest data points
+
+6. In a 2D space, the hyperplane of an SVM is:
+   → B. A line
+
+7. What happens when the margin is maximized?
+   → B. Generalization tends to improve
+
+8. Which equation best represents a linear decision boundary?
+   → B. ax + by + c = 0
+
+9. If data is perfectly linearly separable, SVM will:
+   → C. Find the optimal separating hyperplane
+
+10. Which factor directly influences the position of the SVM hyperplane?
+   → A. Support vectors
+
+11. Why are kernel functions used in SVM?
+   → B. To transform non-linear data into higher dimensions
+
+12. Which of the following is NOT a common SVM kernel?
+   → D. K-Means
+
+13. The Radial Basis Function (RBF) kernel is especially useful when:
+   → B. Data has complex non-linear boundaries
+
+14. What does the kernel trick help avoid?
+   → B. Explicit computation in high-dimensional space
+
+15. Which kernel would generally be the simplest and fastest?
+   → C. Linear
+
+16. What is the role of parameter C in SVM?
+   → B. Controls trade-off between margin width and classification error
+
+17. A very large value of C typically leads to:
+   → B. Smaller margin with fewer training errors
+
+18. What does gamma control in the RBF kernel?
+   → A. Influence of a single training example
+
+19. A very high gamma value may result in:
+   → B. Overfitting
+
+20. Which technique is commonly used to find optimal SVM parameters?
+   → B. Grid search
+
+21. Why is feature scaling important in SVM?
+   → B. Distance calculations are sensitive to feature ranges
+
+22. Which dataset characteristic can make SVM training slower?
+   → B. High-dimensional data with many samples
+
+23. SVM performs especially well in:
+   → B. High-dimensional spaces
+
+24. Which of the following is a limitation of SVM?
+   → B. Computationally expensive for large datasets
+
+25. What happens if classes overlap significantly?
+   → B. Soft-margin SVM can still handle classification
+
+26. What is a soft-margin SVM designed for?
+   → B. Allowing some misclassifications
+
+27. Which optimization concept is central to SVM?
+   → B. Convex optimization
+
+28. In SVM regression (SVR), the goal is to:
+   → B. Predict continuous values within a tolerance margin
+
+29. Which metric is most important in defining support vectors?
+   → A. Euclidean distance to hyperplane
+
+30. Which statement best describes SVM?
+   → B. It seeks an optimal boundary with maximum separation
+
+
+Part 2: Sample Interview Style Questionnaire
+----------------------------------------
+
+1. Explain Support Vector Machine (SVM) in simple terms.
+   SVM is a supervised learning algorithm that finds a separating boundary (hyperplane) between classes with as much empty space (margin) around the boundary as possible.
+
+2. Why is SVM called a maximum-margin classifier?
+   Because among all separating hyperplanes that divide the classes, SVM chooses the one that maximizes the distance to the nearest points from each class.
+
+3. What are support vectors, and why are they important?
+   Support vectors are the training observations closest to or inside/violating the margin. They completely determine the position and orientation of the separating hyperplane; points strictly outside the margin have dual multiplier zero and do not change the boundary if removed.
+
+4. How does SVM find the optimal hyperplane?
+   It solves a convex quadratic optimization problem minimizing (1/2)||w||^2 + C * sum(xi_i) subject to margin constraints y_i(w^T x_i + b) >= 1 - xi_i, xi_i >= 0, which has a unique global optimum for w.
+
+5. What is the difference between hard-margin and soft-margin SVM?
+   Hard-margin SVM requires all training points to be strictly separated with zero margin violations (feasible only on linearly separable data). Soft-margin SVM introduces slack variables xi_i >= 0 weighted by C so some points can lie inside the margin or be misclassified.
+
+6. Why do we use kernels in SVM?
+   Kernels let SVM learn non-linear decision boundaries by implicitly computing inner products in a higher-dimensional feature space where the classes may become linearly separable.
+
+7. Explain the kernel trick with an example.
+   Instead of explicitly forming all high-dimensional coordinates phi(x), a kernel computes phi(x)^T phi(z) directly in input space. For example, K(x, z) = (x^T z)^2 for x, z in R^2 gives (x1 z1 + x2 z2)^2 = phi(x)^T phi(z) for phi(x) = (x1^2, x2^2, sqrt(2) x1 x2) without explicitly constructing phi(x).
+
+8. What is the difference between linear and non-linear SVM?
+   A linear SVM builds a flat hyperplane w^T x + b = 0 in the original feature space. A non-linear SVM uses a kernel (such as RBF or polynomial) to produce curved boundaries in the original space that correspond to a linear hyperplane in the induced feature space.
+
+9. When would you choose a linear kernel over an RBF kernel?
+   When the number of features is very large (e.g., sparse TF-IDF text), when datasets are large and training/inference latency matters, or when validation performance of linear and RBF is nearly equal.
+
+10. What does the parameter C represent in SVM?
+   C controls the trade-off between maximizing the margin (keeping ||w|| small) and penalizing slack/margin violations on the training data.
+
+11. How does changing the value of C affect the model?
+   A small C tolerates wider margins and more margin violations (higher bias, smoother boundary). A large C penalizes violations heavily, narrowing the margin and fitting training data more tightly (risking overfitting when noisy).
+
+12. What is gamma in the RBF kernel?
+   In K(x, z) = exp(-gamma ||x - z||^2), gamma controls how quickly similarity decays with squared Euclidean distance, i.e., the radius of influence of each support vector.
+
+13. What happens if gamma is too high or too low?
+   If gamma is too low, similarities stay flat across large distances and the boundary underfits. If gamma is too high, each support vector only affects a tiny neighborhood around itself, creating overly complex islands and overfitting.
+
+14. Why is feature scaling important before training an SVM?
+   SVM depends on inner products, Euclidean distances (in RBF), and isotropic regularization on ||w||^2. Unscaled features with large numeric ranges dominate distances and distort the regularized boundary.
+
+15. Can SVM handle multi-class classification? How?
+   Yes, via decomposition schemes: One-versus-One (training K(K-1)/2 binary classifiers and voting, as in scikit-learn's SVC) or One-versus-Rest (training K binary classifiers and picking the highest decision score).
+
+16. What are the advantages of SVM?
+   Effective in high-dimensional spaces, memory-efficient representation via support vectors (or a single w vector for linear SVM), convex optimization with no bad local minima, and flexible boundaries via kernels.
+
+17. What are the limitations of SVM?
+   Exact kernel training scales poorly on very large datasets (O(n^2) to O(n^3)), sensitive to unscaled features and C/gamma tuning, and raw decision scores are not calibrated probabilities.
+
+18. Why is SVM effective in high-dimensional datasets?
+   Because margin maximization regularizes ||w||^2 independently of ambient dimension (and dual optimization works via dot products/kernels), avoiding overfitting when features outnumber samples.
+
+19. How does SVM behave when the dataset contains noise or overlapping classes?
+   Hard-margin SVM fails or severely overfits; soft-margin SVM with a well-tuned C allows slack violations on overlapping or mislabeled points so the overall margin stays clean.
+
+20. What is overfitting in SVM, and how can it be avoided?
+   Overfitting occurs when C and/or gamma are too large, wrapping tightly around training noise. It is avoided by scaling features, tuning C and gamma via cross-validation, using a simpler kernel when appropriate, and holding out an untouched test set.
+
+21. Explain the difference between SVM and logistic regression.
+   SVM minimizes hinge loss plus L2 regularization to maximize the geometric margin and depends only on support vectors; logistic regression minimizes cross-entropy (log loss) over all points and directly outputs calibrated log-odds/probabilities.
+
+22. Compare SVM and decision trees.
+   SVM finds smooth linear or kernelized boundaries and requires feature scaling; decision trees split features axis-parallel without needing scaling, handle mixed feature types naturally, and offer rule-based interpretability, though single trees overfit easily.
+
+23. How is SVM different from neural networks?
+   Standard SVM solves a convex optimization problem with a single global optimum and relies on predefined kernels; neural networks learn hierarchical representations via non-convex optimization and scale better to huge datasets (images, audio, text) at the cost of local minima and heavier tuning.
+
+24. What evaluation metrics would you use for an SVM classifier?
+   Confusion matrix, precision, recall, F1 score, ROC-AUC, and precision-recall AUC (average precision), especially on imbalanced datasets where overall accuracy is misleading; plus Brier score / log loss if probabilities are calibrated.
+
+25. What is Support Vector Regression (SVR)?
+   SVR adapts SVM to continuous targets by fitting a function f(x) that ignores residuals within an epsilon-insensitive tube (|y - f(x)| <= epsilon) while keeping ||w||^2 small.
+
+26. How does SVR differ from traditional regression methods?
+   Ordinary least squares penalizes every squared residual; SVR uses an epsilon-insensitive hinge loss (linear beyond epsilon) so points inside the tube incur zero loss and only points on or outside the tube become support vectors.
+
+27. What optimization technique is used in SVM?
+   Convex quadratic programming (solved in practice via dual decomposition methods such as Sequential Minimal Optimization, SMO, or primal subgradient/coordinate descent for linear SVMs).
+
+28. Why can SVM training become computationally expensive?
+   Kernel SVMs require computing and caching entries of an n x n Gram matrix, which scales roughly quadratically to cubically with the number of training examples n.
+
+29. Describe a real-world project where SVM would be a good choice.
+   Classifying sparse, high-dimensional legal/support documents using TF-IDF features with a linear SVM, or detecting manufacturing defects from moderate-sized standardized sensor measurements using an RBF SVM with threshold calibration.
+
+30. If your SVM model performs poorly, what steps would you take to improve it?
+   Check for data leakage or unscaled features, inspect class imbalance and adjust class_weight or decision threshold, tune C and gamma (or switch between linear/poly/RBF kernels) via proper fold-safe cross-validation, and inspect feature quality/encoding (e.g., one-hot encoding unordered categories).

@@ -1,0 +1,154 @@
+A2: SVM MCQ.pdf - Answers
+========================================
+
+Source: SVM MCQ.pdf
+
+1. A linear SVM has w = (3, 4)⊤, b = −10. What is the Euclidean distance between the two canonical margin hyperplanes w⊤x + b = +1 and w⊤x + b = −1?
+   → (B) 2/5
+
+2. Consider the one-dimensional hard-margin training set (−2, −1), (−1, −1), (2, +1), (3, +1), where each pair denotes (xi, yi). Which pair (w, b) solves the canonical hard-margin problem?
+   → (C) (2/3, −1/3)
+
+3. For a trained binary classifier, let mi = yif(xi). Which expression gives the signed geometric margin of training observation i when w ≠ 0?
+   → (A) mi / ∥w∥
+
+4. A decision function is replaced by f̃(x) = af(x), a > 0. Which statement is correct?
+   → (D) Predicted labels and geometric margins remain unchanged, but functional margins scale by a.
+
+5. At an optimum of the standard soft-margin SVM, a training point satisfies 0 < αi < C. Which condition must hold?
+   → (B) yif(xi) = 1
+
+6. At an optimum, a training point satisfies αi = C. Which conclusion is necessarily valid?
+   → (C) yif(xi) ≤ 1.
+
+7. At an optimum, a training point satisfies αi = 0. Which conclusion is necessarily valid?
+   → (A) yif(xi) ≥ 1
+
+8. A positive training observation has f(xi) = −0.4. What is its smallest feasible slack variable?
+   → (D) 1.4
+
+9. A training observation has signed functional margin yif(xi) = 0.3. How should this observation be interpreted?
+   → (B) It is correctly classified but lies inside the margin.
+
+10. Consider the hinge-loss objective J(w, b) = 1/2 ∥w∥² + C ∑_i max{0, 1 − yi(w⊤xi + b)}. Assume no training observation has margin exactly 1. What is its gradient with respect to w?
+   → (C) w − C ∑_{i: yif(xi) < 1} yixi
+
+11. The standard soft-margin SVM dual contains ∑_i αiyi = 0. Which primal property produces this equality?
+   → (A) The intercept is an unconstrained, unregularized variable.
+
+12. Suppose a linear SVM is formulated with b fixed to zero. Which change occurs in its dual?
+   → (D) The equality ∑_i αiyi = 0 is no longer required.
+
+13. For a binary kernel SVM, which expression reconstructs the optimal weight vector in feature space?
+   → (B) w = ∑_i αiyiϕ(xi)
+
+14. A trained kernel SVM has multipliers αi. What is the squared norm of its feature-space weight vector?
+   → (C) ∑_{i,j} αiαjyiyjK(xi, xj)
+
+15. A training set is linearly separable. As C increases sufficiently in the standard soft-margin SVM, what behavior can occur?
+   → (A) The solution coincides with a hard-margin optimum.
+
+16. Let C2 > C1. Compare globally optimal solutions of the same standard soft-margin problem at these two values. Which statement is guaranteed?
+   → (D) The total optimal slack cannot increase.
+
+17. Every training observation is duplicated exactly k times. The objective uses the sum of slack variables. Which new penalty parameter preserves the original primal objective after grouping identical copies?
+   → (B) C/k
+
+18. Two implementations use JA = 1/2 ∥w∥² + C ∑_i ℓi, JB = λ/2 ∥w∥² + 1/n ∑_i ℓi. Which relationship makes their objectives equivalent up to multiplication by a positive constant?
+   → (C) C = 1 / (nλ)
+
+19. All input vectors of a linear SVM are rescaled to x′i = axi, where a > 0. Which penalty parameter C′ makes training on the rescaled data equivalent to the original problem under w′ = w/a and b′ = b?
+   → (A) C′ = C / a²
+
+20. A kernel is multiplied by a positive constant: K′ = sK, where s > 0. Which choice of C′ preserves an equivalent SVM decision function through the dual transformation α′i = αi/s?
+   → (D) C′ = C / s
+
+21. A symmetric similarity function produces the Gram matrix G = [[1, 2], [2, 1]] on two observations. What can be concluded?
+   → (B) It cannot be a positive-semidefinite kernel on the stated domain.
+
+22. Let K1 and K2 be positive-semidefinite kernels on the same domain. Which construction is guaranteed to remain a positive-semidefinite kernel?
+   → (C) K1K2, evaluated pointwise
+
+23. Consider the homogeneous polynomial kernel K(x, z) = (x⊤z)³, x, z ∈ R². What is the dimension of its standard monomial feature map, using only monomials of total degree 3?
+   → (A) 4
+
+24. For x, z ∈ R^d, consider K(x, z) = (1 + x⊤z)^p, where p is a positive integer. How many coordinates are required in the standard monomial feature map containing all degrees from 0 through p?
+   → (D) C(d + p, p)
+
+25. For the Gaussian RBF kernel K(x, z) = exp(−γ∥x − z∥²), what happens to the Gram matrix of a finite set of pairwise distinct observations as γ → ∞?
+   → (B) It approaches the identity matrix.
+
+26. For the same RBF kernel, what happens to its Gram matrix as γ → 0+?
+   → (C) It approaches the all-ones matrix.
+
+27. Inputs for an RBF SVM are rescaled from x to ax, where a > 0. Which new value γ′ preserves all kernel evaluations?
+   → (A) γ′ = γ / a²
+
+28. Assume an RBF SVM has finitely many support vectors. For a test sequence xt whose distance from every support vector tends to infinity, what happens to f(xt)?
+   → (D) It tends to b.
+
+29. Which claim about the sigmoid similarity K(x, z) = tanh(ax⊤z + r) is correct?
+   → (B) It is not guaranteed to be positive semidefinite for arbitrary parameters and inputs.
+
+30. Let K be a positive-semidefinite kernel satisfying K(x, x) > 0 for every input. Which statement about K̃(x, z) = K(x, z) / √(K(x, x)K(z, z)) is correct?
+   → (C) It is positive semidefinite and has unit diagonal.
+
+31. A kernel matrix K is centered using H = I − (1/n)11⊤. Which matrix represents inner products between the centered training feature vectors?
+   → (A) HKH
+
+32. Consider the XOR observations (1, 1), (−1, −1) with label +1, (1, −1), (−1, 1) with label −1. Which feature is sufficient by itself to make these observations linearly separable?
+   → (D) x1x2
+
+33. Two training observations have identical inputs but opposite labels. For the standard soft-margin constraints, what is the smallest possible sum of their slack variables?
+   → (B) 2
+
+34. A hard-margin optimum is known, and one training observation satisfies yif(xi) > 1. If only this observation is removed, which statement is valid?
+   → (C) The original optimum remains optimal.
+
+35. For a feasible linear hard-margin SVM, which uniqueness statement is generally correct?
+   → (A) The optimal w is unique, while dual multipliers need not be unique.
+
+36. Every multiplier of a trained soft-margin SVM is either 0 or C; no multiplier lies strictly between them. What is the main implication for recovering b?
+   → (D) One must use KKT bounds or another valid method because no free support vector is available.
+
+37. A cost-sensitive SVM penalizes slack using ∑_i Ciξi, Ci > 0. What are the corresponding dual box constraints?
+   → (B) 0 ≤ αi ≤ Ci
+
+38. False negatives are substantially more costly than false positives. The positive class is assigned a larger slack penalty than the negative class. Which statement best describes this change?
+   → (C) It makes violations involving positive observations more expensive during optimization.
+
+39. A researcher standardizes all features using the entire dataset and then performs cross-validation. What is the principal methodological issue?
+   → (A) Validation-fold information influences the fitted preprocessing transformation.
+
+40. A researcher tunes C and γ using cross-validation and reports the best score from that same search as the final estimate of generalization performance. Which procedure better controls selection optimism?
+   → (D) Use nested cross-validation with tuning confined to the inner folds.
+
+41. A multiclass SVM uses one-versus-one classification for K classes. How many binary classifiers are trained?
+   → (B) K(K − 1) / 2
+
+42. Three one-versus-one classifiers produce: class A defeats B, class B defeats C, and class C defeats A. What follows under simple vote counting?
+   → (C) All three classes receive one vote, requiring a tie-breaking rule.
+
+43. A binary SVM outputs f(x) = 2.8 for a test observation. Which statement is justified without probability calibration?
+   → (A) The score supports the positive class, but it does not directly specify a class probability.
+
+44. A model uses Platt scaling to estimate probabilities from SVM decision scores. Which description is most accurate?
+   → (D) It fits a sigmoid mapping from decision scores to estimated probabilities.
+
+45. An RBF SVM has m support vectors, and each kernel evaluation for a dense d-dimensional input costs O(d). What is the usual cost of computing one decision score, excluding unrelated overhead?
+   → (B) O(md)
+
+46. A linear SVM is initially represented by f(x) = ∑_{i∈SV} αiyix⊤_i x + b. How can prediction be accelerated without changing f(x)?
+   → (C) Precompute w = ∑_{i∈SV} αiyixi and evaluate w⊤x + b.
+
+47. Consider squared-slack SVM training: min_{w,b,ξ} 1/2 ∥w∥² + C/2 ∑_i ξi² with the usual soft-margin constraints and ξi ≥ 0. Relative to the standard linear-slack dual, which structural change occurs?
+   → (A) The upper bounds αi ≤ C disappear, and a quadratic penalty on α appears.
+
+48. For ε-insensitive support vector regression, let the residual be r = y − f(x). If ε = 0.5 and r = −1.2, what is the ε-insensitive loss?
+   → (D) 0.7
+
+49. In standard ε-SVR, a training observation satisfies |yi − f(xi)| < ε. What must hold for its two associated dual multipliers αi and α*_i at an optimum?
+   → (B) αi = α*_i = 0
+
+50. Consider the one-class SVM formulation min_{w,ρ,ξ} 1/2 ∥w∥² + 1/(νn) ∑_i ξi − ρ subject to w⊤ϕ(xi) ≥ ρ − ξi, ξi ≥ 0, 0 < ν ≤ 1. Which pair of statements follows from its standard optimality conditions? Here, a training outlier means an observation with strictly positive optimal slack.
+   → (C) ν is an upper bound on the outlier fraction and a lower bound on the support-vector fraction.
