@@ -61,8 +61,8 @@ Date: 2026-09-18
 18. Which statement about KNN and dimensionality is TRUE?
     → B) KNN can suffer from the curse of dimensionality
 
-19. Suppose the five nearest neighbors of a test sample have labels: A, A, B, B, B. If K=5, what will standard majority-vote KNN predict?
+19. Suppose the five nearest neighbors of a test sample have labels: A, B, B, A, B. If K=5, what will standard majority-vote KNN predict?
     → B) B
 
-20. Tricky: Suppose K=1 gives 95% training accuracy and 80% test accuracy, while K=5 gives 88% training accuracy and 90% test accuracy. Which statement is MOST reasonable?
-    → B) K=5 may generalize better to unseen data
+20. Tricky: Suppose K=3 gives 95% training accuracy and 80% test accuracy, while K=15 gives 88% training accuracy and 90% test accuracy. Which statement is MOST reasonable?
+    → B) K=15 may generalize better to unseen data

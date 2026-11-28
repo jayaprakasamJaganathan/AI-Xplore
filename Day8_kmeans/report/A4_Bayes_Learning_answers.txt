@@ -10,21 +10,20 @@ Date: 2026-09-18
 2. Which of the following correctly represents Bayes' theorem?
    → B) P(A|B) = P(B|A)P(A) / P(B)
 
-3. In Bayes' theorem, P(A|B) is referred to as:
-   → B) Posterior
+3. In Bayes' theorem, P(A) is referred to as:
+   → C) Prior
 
-4. What does P(B|A) represent?
-   → A) Probability of B given A
+4. What does P(A|B) represent?
+   → B) Probability of A given B
 
-5. What does P(A) represent in Bayes' theorem?
-   → A) Prior probability
+5. What does P(B|A) represent in Bayes' theorem?
+   → C) Likelihood
 
 6. A classifier chooses the class having the highest posterior probability. Which principle is it using?
    → B) Maximum A Posteriori estimation
 
-7. Suppose P(A)=0.5, P(B)=0.4, and P(B|A)=0.2. What is P(A|B)?
-   → C) 0.25
-   Calculation: P(A|B) = P(B|A)P(A)/P(B) = 0.2 * 0.5 / 0.4 = 0.25
+7. Suppose P(A)=0.4, P(B|A)=0.5, and P(B)=0.2. What is P(A|B)?
+   → [SOURCE UNCLEAR] (Computed value P(A|B) = (0.5 × 0.4) / 0.2 = 1.00 is not among the source options: A. 0.10, B. 0.25, C. 0.50, D. 0.80)
 
 8. A disease occurs in 1% of a population. A diagnostic test has a sensitivity of 90% and a false-positive rate of 5%. If a randomly selected person tests positive, which factor is most important when determining the probability that the person actually has the disease?
    → C) The disease prevalence as well as the test characteristics
