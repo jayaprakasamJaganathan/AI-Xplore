@@ -1,0 +1,154 @@
+A2: Logistic Regression MCQs - Answers
+========================================
+
+Source: Logistic Regression MCQs
+
+1. Logistic regression is primarily used for:
+   → B) Classification problems
+
+2. The output of logistic regression represents:
+   → B) Probability
+
+3. The function used in logistic regression is:
+   → B) Sigmoid function
+
+4. The sigmoid function outputs values between:
+   → B) 0 to 1
+
+5. Logistic regression assumes relationship between features and:
+   → A) Probability of class
+
+6. Decision boundary in logistic regression is:
+   → B) Always linear
+
+7. If predicted probability is 0.7, predicted class (threshold 0.5) is:
+   → B) 1
+
+8. Logistic regression is based on:
+   → B) Maximum likelihood estimation
+
+9. Which loss function is used in logistic regression?
+   → B) Cross-entropy loss
+
+10. Logistic regression is best suited for:
+   → B) Binary classification
+
+11. A probability output of 0.49 means:
+   → B) Class 0
+
+12. If threshold is increased from 0.5 to 0.8, model becomes:
+   → A) More strict in predicting class 1
+
+13. Logistic regression works best when:
+   → B) Classes are linearly separable
+
+14. Multicollinearity in logistic regression affects:
+   → B) Coefficient stability
+
+15. If model outputs only 0 or 1 always, it may indicate:
+   → B) Overconfidence or overfitting
+
+16. Odds in logistic regression refer to:
+   → A) Probability ratio
+
+17. Log-odds is also called:
+   → B) Logit
+
+18. Increasing regularization in logistic regression:
+   → B) Reduces overfitting
+
+19. Which metric is NOT ideal for imbalanced data?
+   → A) Accuracy
+
+20. Logistic regression outputs can be interpreted as:
+   → B) Probabilities
+
+21. What does this code do? “model.fit(X_train, y_train)”
+   → B) Trains logistic model
+
+22. What is returned by: “model.predict(X_test)”
+   → B) Class labels
+
+23. What does this return? “model.predict_proba(X_test)”
+   → B) Probabilities of each class
+
+24. Which function is used in sklearn for logistic regression?
+   → B) LogisticRegression()
+
+25. What happens if you skip scaling in logistic regression?
+   → B) May affect convergence
+
+26. What does this represent? “model.coef_”
+   → B) Feature weights
+
+27. What does this represent? “model.intercept_”
+   → B) Bias term
+
+28. Which is true about .predict()?
+   → B) Returns class labels
+
+29. What does this compute? “log_loss(y_true, y_pred_proba)”
+   → B) Cross entropy loss
+
+30. What happens if target is continuous in logistic regression?
+   → C) Fails or produces incorrect output
+
+31. Which library is commonly used?
+   → A) sklearn
+
+32. What does regularization control?
+   → B) Model complexity
+
+33. What does C parameter in logistic regression control?
+   → B) Regularization strength
+
+34. What happens if C is very large?
+   → B) Weak regularization
+
+35. What is effect of solver in logistic regression?
+   → B) Optimization method
+
+36. If model performs well on training but poorly on test data:
+   → B) Overfitting
+
+37. If dataset is highly imbalanced, best metric is:
+   → B) Precision/Recall
+
+38. Logistic regression fails when:
+   → B) Data is highly non-linear
+
+39. If decision boundary is straight line, model is:
+   → A) Logistic regression
+
+40. Adding irrelevant features leads to:
+   → B) Noise in model
+
+41. If probability outputs are all ~0.5:
+   → B) Model is uncertain
+
+42. If threshold is reduced to 0.2:
+   → B) More positives
+
+43. If data is perfectly separable, logistic regression:
+   → B) Works well but may overfit
+
+44. Regularization helps in:
+   → B) Reducing overfitting
+
+45. If coefficients are extremely large, it indicates:
+   → B) Overfitting
+
+46. Logistic regression is a:
+   → B) Parametric model
+
+47. If precision is high but recall is low:
+   → A) Many false negatives
+
+48. If dataset has outliers, logistic regression:
+   → B) Sensitive
+
+49. Best way to improve logistic regression is:
+   → B) Feature engineering
+
+50. Logistic regression outputs are transformed using:
+   → B) Sigmoid

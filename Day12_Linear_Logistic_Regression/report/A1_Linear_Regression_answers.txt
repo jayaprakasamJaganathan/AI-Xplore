@@ -1,0 +1,154 @@
+A1: Linear Regression MCQs - Answers
+========================================
+
+Source: Linear Regression MCQs
+
+1. Which of the following best describes the goal of linear regression?
+   → C) Model relationship between dependent and independent variables
+
+2. In linear regression, the relationship between variables is assumed to be:
+   → B) Always linear in parameters
+
+3. What does the error term in linear regression represent?
+   → B) Unexplained variation in data
+
+4. Which metric is most sensitive to outliers?
+   → B) MSE
+
+5. If R² = 0, it means:
+   → B) No relationship explained by model
+
+6. Multicollinearity affects:
+   → B) Relationship between independent variables
+
+7. Which assumption is NOT required in linear regression?
+   → D) Normal distribution of input features
+
+8. Gradient descent is used to:
+   → A) Reduce model error
+
+9. Which transformation helps handle skewed data?
+   → B) Log transformation
+
+10. In simple linear regression, how many independent variables are used?
+   → B) 1
+
+11. If adding more features always increases R², what risk arises?
+   → B) Overfitting
+
+12. A high training R² but low test R² indicates:
+   → C) Overfitting
+
+13. Which situation violates linear regression assumptions most?
+   → C) Non-linear relationship between features and target
+
+14. If residuals show a pattern, it suggests:
+   → B) Model is biased
+
+15. Which feature type requires encoding before regression?
+   → C) Categorical
+
+16. A model with high bias usually:
+   → B) Underfits
+
+17. Increasing training data usually reduces:
+   → B) Variance
+
+18. What happens if two features are highly correlated?
+   → B) Multicollinearity issue
+
+19. Which is NOT a regression metric?
+   → C) Precision
+
+20. The best-fit line minimizes:
+   → B) Sum of squared errors
+
+21. What does this code do? “model.fit(X_train, y_train)”
+   → B) Trains model
+
+22. What is y_pred in regression? “y_pred = model.predict(X_test)”
+   → B) Predicted outputs
+
+23. What does this function compute? “mean_squared_error(y_test, y_pred)”
+   → C) Average squared error
+
+24. What will happen if you forget scaling before regression?
+   → C) Can distort model performance
+
+25. What does train_test_split ensure?
+   → B) Random separation of data
+
+26. In this code, what is missing? “model = LinearRegression()”“model.fit(X, y)”
+   → A) Prediction step
+
+27. What does model.coef_ represent?
+   → B) Feature weights
+
+28. What does this line compute? “model.intercept_”
+   → B) Bias term
+
+29. Which is correct about .predict()?
+   → C) Generates output predictions
+
+30. What happens if y is categorical in linear regression?
+   → C) Model fails or gives invalid results
+
+31. What is the output shape of predict(X) typically?
+   → B) Same as y
+
+32. Which library is commonly used?
+   → B) sklearn
+
+33. What does this code compute?  “r2_score(y_test, y_pred)”
+   → B) Model fit quality
+
+34. What happens if you train on full dataset without test split?
+   → B) Overfitting cannot be detected
+
+35. What does normalization affect?
+   → B) Feature scale
+
+36. If house price prediction model fails in real world despite high training accuracy, likely issue is:
+   → B) Overfitting
+
+37. A dataset with strong seasonal pattern needs:
+   → B) Feature engineering
+
+38. If residual plot shows funnel shape, it indicates:
+   → B) Heteroscedasticity
+
+39. Adding irrelevant features usually:
+   → B) Increases noise
+
+40. Which model is most interpretable?
+   → C) Linear regression
+
+41. If two features are identical, regression will:
+   → B) Fail or become unstable
+
+42. Outliers in target variable mostly affect:
+   → B) Regression strongly
+
+43. If slope is zero in regression line, it means:
+   → B) No relationship between variables
+
+44. Increasing polynomial degree in regression:
+   → B) Increases non-linearity
+
+45. If all predictions are same value, model is:
+   → B) Underfitting
+
+46. If dataset size increases significantly, variance usually:
+   → B) Decreases
+
+47. Which is most important for regression performance?
+   → B) Feature quality
+
+48. A model with low training error but high test error is:
+   → B) Overfitted
+
+49. If relationship between X and y is exponential, linear regression:
+   → B) May perform poorly
+
+50. Best way to improve linear regression performance is usually:
+   → B) Better feature engineering
