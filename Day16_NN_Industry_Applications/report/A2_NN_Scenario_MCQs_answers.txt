@@ -1,0 +1,79 @@
+A2: NN - MCQ (Scenario based).docx - Answers
+========================================
+
+Source: NN - MCQ (Scenario based).docx
+
+1. Customer Churn Prediction: A telecom company trains a neural network to predict customer churn. The model achieves 99% training accuracy but only 71% testing accuracy. What is the most likely issue?
+   → B. Overfitting
+
+2. Learning Rate: During training, the loss fluctuates wildly and never stabilizes. What is the most likely reason?
+   → A. Learning rate is too high
+
+3. Slow Learning: A neural network has completed 100 epochs, but the loss decreases only slightly after each epoch. What could be the primary reason?
+   → A. Learning rate is too low
+
+4. Binary Classification: A bank wants to predict whether a customer will default on a loan (Yes/No). Which output layer configuration is most appropriate?
+   → A. One neuron with Sigmoid activation
+
+5. Multi-Class Classification: A hospital wants to classify patients into Low, Medium, and High disease risk. Which output layer is most appropriate?
+   → C. Three neurons with Softmax
+
+6. Regression Problem: A construction company wants to predict concrete compressive strength. Which output activation is most appropriate?
+   → C. Linear
+
+7. Feature Scaling: An energy dataset contains: Temperature: 15–45, Electricity Consumption: 100–800, Building Area: 5,000–100,000. Before training a neural network, what should be done?
+   → B. Feature scaling
+
+8. Imbalanced Dataset: A fraud detection dataset contains: 99% Legitimate Transactions, 1% Fraud Transactions. Which metric is more informative than accuracy?
+   → B. F1-Score
+
+9. Vanishing Gradient: A very deep neural network stops learning after adding many hidden layers. Which issue is most likely occurring?
+   → B. Vanishing gradients
+
+10. Hidden Layers: A participant adds ten hidden layers to a dataset containing only five input features and 2,000 samples. What is the biggest concern?
+   → B. Overfitting
+
+11. Batch Size: A dataset contains 50,000 records. The participant chooses a batch size of 64. What does this mean?
+   → A. The model uses 64 samples before updating weights.
+
+12. Epochs: A participant trains a model for 50 epochs. What does this imply?
+   → B. The entire dataset is processed 50 times.
+
+13. Dropout: After introducing Dropout, training accuracy decreases slightly, but validation accuracy improves. What is the likely explanation?
+   → A. The model is overfitting less.
+
+14. Optimizer Selection: Two identical neural networks are trained. One uses Gradient Descent. The other uses Adam. Which statement is generally true?
+   → A. Adam often converges faster.
+
+15. Activation Function: A participant accidentally uses a Linear activation function in every hidden layer. What is the consequence?
+   → A. The model behaves similarly to linear regression.
+
+16. Regression Evaluation: An organization predicts hourly electricity consumption. Which evaluation metric is most appropriate?
+   → C. Mean Squared Error
+
+17. Classification Evaluation: A company predicts whether employees will leave. Which loss function is most appropriate?
+   → A. Binary Cross-Entropy
+
+18. Model Complexity: Increasing hidden neurons causes training accuracy to increase continuously while validation accuracy starts decreasing. What is the best interpretation?
+   → A. The model is beginning to overfit.
+
+19. Early Stopping: Validation loss starts increasing while training loss continues decreasing. What technique would be appropriate?
+   → A. Early Stopping
+
+20. Missing Values: A participant directly trains a neural network without handling missing values. What is the likely outcome?
+   → A. Training may fail or produce unreliable results.
+
+21. Number of Output Neurons: A participant builds a neural network for predicting five vehicle types but uses only one output neuron. What is the most likely issue?
+   → A. Incorrect network architecture
+
+22. Dataset Size: A participant has only 500 training samples but builds a neural network with 25 hidden layers. What challenge is most likely?
+   → A. Overfitting due to excessive model complexity
+
+23. Shuffling Data: Before each epoch, the training samples are randomly shuffled. Why is this beneficial?
+   → A. It helps reduce learning bias caused by data order.
+
+24. Weight Initialization: Two participants build identical neural networks but use different random weight initializations. Why might their final accuracies differ slightly?
+   → A. Different initial weights can lead to different optimization paths.
+
+25. Business Scenario: A manufacturing company wants to predict defective products using sensor readings from production machines. Initial experiments show that the relationships among temperature, pressure, vibration, and humidity are highly nonlinear. Why is a neural network an appropriate choice?
+   → A. It can model complex nonlinear relationships among multiple variables.

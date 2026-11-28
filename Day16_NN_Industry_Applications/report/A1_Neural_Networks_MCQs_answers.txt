@@ -1,0 +1,109 @@
+A1: Neural Networks - MCQ.docx - Answers
+========================================
+
+Source: Neural Networks - MCQ.docx
+
+1. What is the primary purpose of an activation function in a neural network?
+   → B. To introduce non-linearity into the model
+
+2. Which of the following is NOT a commonly used activation function?
+   → D. Euclidean
+
+3. What is the role of weights in a neural network?
+   → A. They determine the importance of each input feature.
+
+4. What does a bias term help a neuron achieve?
+   → B. Shift the activation function to improve learning
+
+5. Which learning paradigm is typically used for Feedforward Neural Networks?
+   → B. Supervised Learning
+
+6. During forward propagation, information flows:
+   → C. From input layer to output layer
+
+7. What is the primary objective of backpropagation?
+   → B. Update model weights using gradients
+
+8. Which algorithm is commonly used to optimize neural network weights?
+   → B. Gradient Descent
+
+9. What does the learning rate control?
+   → B. Size of weight updates
+
+10. If the learning rate is extremely high, the model is most likely to:
+   → C. Overshoot the optimal solution
+
+11. Which loss function is commonly used for binary classification?
+   → B. Binary Cross-Entropy
+
+12. Which loss function is generally preferred for regression problems?
+   → B. Mean Squared Error
+
+13. Which activation function is most commonly used in hidden layers of modern neural networks?
+   → C. ReLU
+
+14. What is the primary purpose of the Softmax activation function?
+   → B. Produce probabilities across multiple classes
+
+15. Which optimizer often converges faster than standard Gradient Descent?
+   → B. Adam
+
+16. What is an epoch?
+   → B. One complete pass through the training dataset
+
+17. What is a batch in neural network training?
+   → B. A subset of training samples used in one update
+
+18. Which situation best indicates overfitting?
+   → A. High training accuracy and low test accuracy
+
+19. Which technique helps reduce overfitting in neural networks?
+   → B. Dropout
+
+20. What does Dropout do during training?
+   → B. Randomly deactivates neurons
+
+21. Which preprocessing step is generally recommended before training a neural network?
+   → B. Feature Scaling
+
+22. Why is feature scaling important for neural networks?
+   → B. It improves optimization and convergence.
+
+23. Which evaluation metric is most appropriate for an imbalanced binary classification problem?
+   → B. F1-score
+
+24. Which of the following is NOT a hyperparameter?
+   → D. Learned Weight Values
+
+25. What is the purpose of a validation dataset?
+   → B. Tune hyperparameters and monitor generalization
+
+26. Which statement about hidden layers is TRUE?
+   → A. Hidden layers perform feature extraction through nonlinear transformations.
+
+27. Which factor directly affects the number of trainable parameters in a neural network?
+   → B. Number of neurons and layers
+
+28. If a model performs poorly on both training and testing datasets, it is most likely experiencing:
+   → B. Underfitting
+
+29. Which statement best describes the purpose of hidden neurons?
+   → B. They learn intermediate representations of the input data.
+
+30. Why are neural networks often preferred for complex real-world problems?
+   → C. They can learn highly nonlinear relationships among variables.
+
+31. A neural network achieves 99% accuracy on the training dataset but only 72% on the testing dataset. What is the most likely explanation?
+   → B. Overfitting
+
+32. While training a neural network, the loss stops decreasing after a few epochs and remains almost constant. Which of the following could be a possible reason?
+   → D. Any of the above.
+
+33. During experimentation, increasing the number of hidden layers significantly increases training accuracy but decreases validation accuracy. What should be considered first?
+   → A. Adding dropout or regularization
+
+34. Which combination is most appropriate for a three-class classification problem?
+   → C. Softmax + Categorical Cross-Entropy
+
+35. A dataset contains input features with values ranging from 0–1 and another feature ranging from 0–1,000,000. What is the most appropriate preprocessing step before training a neural network?
+   → C. Apply feature scaling or normalization.
