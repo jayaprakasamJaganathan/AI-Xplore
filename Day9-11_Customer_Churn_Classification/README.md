@@ -121,10 +121,10 @@ jupyter notebook customer_churn_implementation.ipynb
 ```
 
 ### Dependencies
-- Python 3.10+
+- Python 3.12
 - pandas, numpy
 - scikit-learn
-- matplotlib, seaborn
+- matplotlib
 - openpyxl (for Excel reading)
 
 ## Key Takeaways
